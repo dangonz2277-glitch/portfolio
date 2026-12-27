@@ -41,14 +41,15 @@ Sin frameworks ni dependencias. HTML, CSS y JavaScript puros.
 
 ## `> características`
 
-- 🌌 **Fondo interactivo en Canvas:** ondas de puntos que reaccionan al mouse y a los clics.
-- 🌊 **Transiciones entre secciones:** desenfoque, ondulación del fondo y aparición escalonada.
-- ⌨️ **Estética de consola:** tipografía JetBrains Mono y cursor parpadeante.
-- 🎞️ **Grano de película** en tono morado, animado con CSS.
+- 🌌 **Fondo inmersivo en WebGL:** polvo cósmico con profundidad y paralaje que reacciona al mouse, a los clics y al cambio de sección (la cámara avanza o retrocede).
+- ⌨️ **Paleta de comandos:** `Ctrl/⌘ + K` o `/` para ir a una sección, cambiar de idioma, copiar el correo o abrir cualquier proyecto o red.
+- 🧭 **Navegación:** bloque de selección que se desliza, atajos `←` `→` y `1`–`4`, deslizar en móvil, enlaces directos (`#web`, `#redes`) y botón Atrás.
+- 🖥️ **Barra de estado tipo IDE:** hora de La Paz, sección actual y acceso al menú. Barra de progreso de lectura en la parte superior.
+- 🎞️ **Detalles de fotógrafo:** marcas de enfoque de visor al pasar el mouse sobre las tarjetas.
 - 🌐 **Bilingüe (ES / EN):** botón de idioma y detección automática del idioma del navegador.
-- ⚡ **Optimizado:** dibujo por lotes, 30 fps (15 en reposo), pausa con la pestaña oculta y respeto a `prefers-reduced-motion`.
+- ⚡ **Optimizado:** partículas en la GPU (bajo consumo), 30 fps (15 en reposo), pausa con la pestaña oculta, respaldo 2D sin WebGL y respeto a `prefers-reduced-motion`.
+- ♿ **Accesible:** foco visible, contraste alto, etiquetas ARIA y navegación completa con teclado.
 - 📱 **Responsive.**
-- ⌨️ **Navegación con teclado:** flechas ← →.
 
 ## `> estructura`
 
@@ -56,7 +57,8 @@ Sin frameworks ni dependencias. HTML, CSS y JavaScript puros.
 portfolio/
 ├── index.html      # contenido y secciones
 ├── style.css       # tema, animaciones y layout
-├── script.js       # fondo, transiciones e idioma
+├── bg.js           # fondo WebGL (con respaldo 2D)
+├── script.js       # navegación, paleta de comandos e idioma
 ├── lang/
 │   ├── es.js       # textos base en español
 │   └── en.js       # traducción al inglés

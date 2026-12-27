@@ -6,6 +6,18 @@
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
     <title>Daniel Pérez Arandia</title>
+    <meta name="description" content="Portafolio de Daniel Pérez Arandia: informática, desarrollo web, diseño gráfico y fotografía. La Paz, Bolivia." />
+    <meta name="theme-color" content="#000000" />
+    <meta name="color-scheme" content="dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Daniel Pérez Arandia" />
+    <meta property="og:description" content="Informática, desarrollo web, diseño y fotografía · La Paz, Bolivia" />
+    <meta property="og:url" content="https://dangonz2277-glitch.github.io/portfolio/" />
+    <meta property="og:image" content="https://dangonz2277-glitch.github.io/portfolio/img/og.jpg" />
+    <link rel="canonical" href="https://dangonz2277-glitch.github.io/portfolio/" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2712%27%20fill%3D%27%23000%27/%3E%3Cpath%20d%3D%27M16%2022l14%2010-14%2010%27%20fill%3D%27none%27%20stroke%3D%27%23e8e8e8%27%20stroke-width%3D%275%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27/%3E%3Cpath%20d%3D%27M36%2044h14%27%20stroke%3D%27%238b72ee%27%20stroke-width%3D%275%27%20stroke-linecap%3D%27round%27/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&amp;display=swap"
         rel="stylesheet" />
     <link href="style.css" rel="stylesheet" />
@@ -13,201 +25,212 @@
 
 <body>
     <canvas id="bg"></canvas>
+    <div id="glow"></div>
     <div id="grain"></div>
-    <nav>
+    <div id="vig"></div>
+    <nav aria-label="Secciones">
         <span class="logo">~/portfolio $</span>
-        <button class="on tab" data-i18n="nav1">01_sobre_mi</button>
-        <button class="tab" data-i18n="nav2">02_diseño</button>
-        <button class="tab" data-i18n="nav3">03_web</button>
-        <button class="tab" data-i18n="nav4">04_redes</button>
+        <span class="sel" aria-hidden="true"></span>
+        <button class="on tab" aria-current="page" data-i18n="nav_sobre_mi">01_sobre_mi</button>
+        <button class="tab" data-i18n="nav_diseno">02_diseño</button>
+        <button class="tab" data-i18n="nav_web">03_web</button>
+        <button class="tab" data-i18n="nav_redes">04_redes</button>
         <button aria-label="Language" class="lang" id="lang">ES</button>
     </nav>
     <main>
         <section class="on">
-            <p class="tag rv" data-i18n="s1_tag1" style="--i:0"><b>const</b> dev = <b>"Informático"</b>;</p>
-            <h1 class="rv" data-i18n="s1_titulo2" style="--i:1">DANIEL<br />PÉREZ<br />ARANDIA<span class="cur"></span>
+            <p class="tag rv" data-i18n="s1_tag" style="--i:0"><b>const</b> dev = <b>"Informático"</b>;</p>
+            <h1 class="rv" data-i18n="s1_titulo" style="--i:1">DANIEL<br />PÉREZ<br />ARANDIA<span class="cur"></span>
             </h1>
-            <p class="lead rv" data-i18n="s1_texto3" style="--i:2">Informático · Desarrollador de software y
+            <p class="lead rv" data-i18n="s1_intro" style="--i:2">Informático · Desarrollador de software y
                 arquitectura de sistemas. Bilingüe, galardonado "Teacher de Oro" 2026. Cofundador de proyectos digitales
                 con foco en liderazgo, marketing y ventas.</p>
-            <div class="stats rv" style="--i:3">
-                <span>Python</span><span>JavaScript</span><span>HTML/CSS</span><span>Java</span><span>C#</span><span>SQL</span>
+            <div class="cta rv" style="--i:3">
+                <button class="btn solid" type="button" data-go="2" data-i18n="s1_cta_proyectos">Ver proyectos</button>
+                <button class="btn" type="button" data-go="3" data-i18n="s1_cta_contacto">Contacto</button>
             </div>
-            <div class="stats rv" style="--i:4"><span>PostgreSQL</span><span>Oracle
-                    10g</span><span>Git</span><span>Android
-                    Studio</span><span>Figma</span><span>Photoshop</span><span>Lightroom</span><span>Fotografía</span><span>FL
-                    Studio</span></div>
-            <div class="stats rv" style="--i:5"><span data-i18n="s1_idioma4">Español · nativo</span><span
-                    data-i18n="s1_idioma5">Inglés · avanzado</span><span data-i18n="s1_idioma6">Italiano · básico</span>
-            </div>
-            <h3 class="sub rv" data-i18n="s1_sub7" style="--i:6">experiencia</h3>
+            <dl class="stack rv" style="--i:4">
+                <div><dt data-i18n="s1_stack_lenguajes">lenguajes</dt><dd><span>Python</span><span>JavaScript</span><span>HTML/CSS</span><span>Java</span><span>C#</span><span>SQL</span></dd></div>
+                <div><dt data-i18n="s1_stack_herramientas">datos y herramientas</dt><dd><span>PostgreSQL</span><span>Oracle 10g</span><span>Git</span><span>Android Studio</span></dd></div>
+                <div><dt data-i18n="s1_stack_diseno">diseño y multimedia</dt><dd><span>Figma</span><span>Photoshop</span><span>Lightroom</span><span>Fotografía</span><span>FL Studio</span></dd></div>
+                <div><dt data-i18n="s1_stack_idiomas">idiomas</dt><dd><span data-i18n="s1_idioma_es">Español · nativo</span><span data-i18n="s1_idioma_en">Inglés · avanzado</span><span data-i18n="s1_idioma_it">Italiano · básico</span></dd></div>
+            </dl>
+            <h3 class="sub rv" data-i18n="s1_sub_experiencia" style="--i:6">experiencia</h3>
             <div class="list rv" style="--i:7">
-                <div class="row"><span class="d" data-i18n="s1_fecha8">Sep 2025 — Presente</span>
-                    <div><b data-i18n="s1_cargo9">Prof. de Inglés</b><small data-i18n="s1_lugar10">Grupo Elite (ex
+                <div class="row now"><span class="d" data-i18n="s1_exp_elite_fecha">Sep 2025 — Presente</span>
+                    <div><b data-i18n="s1_exp_elite_cargo">Prof. de Inglés</b><small data-i18n="s1_exp_elite_lugar">Grupo Elite (ex
                             Benjamin Franklin Institute) · La Paz</small>
-                        <p data-i18n="s1_desc11">Speaking, inglés técnico para programación y gestión de grupos.</p>
+                        <p data-i18n="s1_exp_elite_desc">Speaking, inglés técnico para programación y gestión de grupos.</p>
                     </div>
                 </div>
-                <div class="row"><span class="d" data-i18n="s1_fecha12">Jul — Ago 2025</span>
-                    <div><b data-i18n="s1_cargo13">Coord. Web / Pasante</b><small data-i18n="s1_lugar14">BITS ·
+                <div class="row"><span class="d" data-i18n="s1_exp_bits_fecha">Jul — Ago 2025</span>
+                    <div><b data-i18n="s1_exp_bits_cargo">Coord. Web / Pasante</b><small data-i18n="s1_exp_bits_lugar">BITS ·
                             Boliviana de Innovación Tecnológica Satelital</small>
-                        <p data-i18n="s1_desc15">Coordinación de proyectos web, requerimientos con clientes, análisis
+                        <p data-i18n="s1_exp_bits_desc">Coordinación de proyectos web, requerimientos con clientes, análisis
                             UI/UX y contenidos institucionales.</p>
                     </div>
                 </div>
-                <div class="row"><span class="d" data-i18n="s1_fecha16">Ago 2024 — Jul 2025</span>
-                    <div><b data-i18n="s1_cargo17">Cofundador &amp; Dir. Digital</b><small data-i18n="s1_lugar18">GANXZ
+                <div class="row"><span class="d" data-i18n="s1_exp_ganxz_fecha">Ago 2024 — Jul 2025</span>
+                    <div><b data-i18n="s1_exp_ganxz_cargo">Cofundador &amp; Dir. Digital</b><small data-i18n="s1_exp_ganxz_lugar">GANXZ
                             · La Paz</small>
-                        <p data-i18n="s1_desc19">Identidad visual, marketing digital, atención al cliente y ventas
+                        <p data-i18n="s1_exp_ganxz_desc">Identidad visual, marketing digital, atención al cliente y ventas
                             online.</p>
                     </div>
                 </div>
-                <div class="row"><span class="d" data-i18n="s1_fecha20">2024 · 2025</span>
-                    <div><b data-i18n="s1_cargo21">Tutor / Actor de Reality Show</b><small
-                            data-i18n="s1_lugar22">Benjamin Franklin Institute · La Paz</small>
-                        <p data-i18n="s1_desc23">Tutoría de inglés técnico y contenido audiovisual de alto alcance.</p>
+                <div class="row"><span class="d" data-i18n="s1_exp_bfi_fecha">2024 · 2025</span>
+                    <div><b data-i18n="s1_exp_bfi_cargo">Tutor / Actor de Reality Show</b><small
+                            data-i18n="s1_exp_bfi_lugar">Benjamin Franklin Institute · La Paz</small>
+                        <p data-i18n="s1_exp_bfi_desc">Tutoría de inglés técnico y contenido audiovisual de alto alcance.</p>
                     </div>
                 </div>
             </div>
-            <h3 class="sub rv" data-i18n="s1_sub24" style="--i:8">educación y premios</h3>
+            <h3 class="sub rv" data-i18n="s1_sub_educacion" style="--i:8">educación y premios</h3>
             <div class="list rv" style="--i:9">
-                <div class="row"><span class="d" data-i18n="s1_fecha25">Último año</span>
-                    <div><b data-i18n="s1_cargo26">Lic. en Informática</b><small data-i18n="s1_lugar27">Universidad
+                <div class="row"><span class="d" data-i18n="s1_edu_umsa_fecha">Último año</span>
+                    <div><b data-i18n="s1_edu_umsa_titulo">Lic. en Informática</b><small data-i18n="s1_edu_umsa_lugar">Universidad
                             Mayor de San Andrés (UMSA)</small>
-                        <p></p>
                     </div>
                 </div>
-                <div class="row"><span class="d" data-i18n="s1_fecha28">2016</span>
-                    <div><b data-i18n="s1_cargo29">Bachiller en Humanidades</b><small data-i18n="s1_lugar30">Colegio San
+                <div class="row"><span class="d" data-i18n="s1_edu_colegio_fecha">2016</span>
+                    <div><b data-i18n="s1_edu_colegio_titulo">Bachiller en Humanidades</b><small data-i18n="s1_edu_colegio_lugar">Colegio San
                             Antonio de Padua</small>
-                        <p></p>
                     </div>
                 </div>
-                <div class="row"><span class="d" data-i18n="s1_fecha31">Feb 2026</span>
-                    <div><b data-i18n="s1_cargo32">Teacher de Oro</b><small data-i18n="s1_lugar33">Grupo Elite</small>
-                        <p data-i18n="s1_desc34">Excelencia en la enseñanza.</p>
+                <div class="row"><span class="d" data-i18n="s1_premio_teacher_fecha">Feb 2026</span>
+                    <div><b data-i18n="s1_premio_teacher_titulo">Teacher de Oro</b><small data-i18n="s1_premio_teacher_lugar">Grupo Elite</small>
+                        <p data-i18n="s1_premio_teacher_desc">Excelencia en la enseñanza.</p>
                     </div>
                 </div>
             </div>
         </section>
         <section>
-            <p class="tag rv" data-i18n="s2_tag1" style="--i:0"><b>import</b> diseño <b>from</b> "./grafico";</p>
-            <h2 class="rv" data-i18n="s2_titulo2" style="--i:1">DISEÑO<span class="cur"></span></h2>
+            <p class="tag rv" data-i18n="s2_tag" style="--i:0"><b>import</b> diseño <b>from</b> "./grafico";</p>
+            <h2 class="rv" data-i18n="s2_titulo" style="--i:1">DISEÑO<span class="cur"></span></h2>
             <div class="grid">
                 <div class="card rv" style="--i:2">
                     <div class="ph">logo_01.jpg</div>
-                    <div class="cap"><span data-i18n="s2_nombre3">Logo Empresa A</span><small
-                            data-i18n="s2_sub4">Branding</small></div>
+                    <div class="cap"><span data-i18n="s2_pieza_logo_a_nombre">Logo Empresa A</span><small
+                            data-i18n="s2_pieza_logo_a_sub">Branding</small></div>
                 </div>
                 <div class="card rv" style="--i:3">
                     <div class="ph">logo_02.jpg</div>
-                    <div class="cap"><span data-i18n="s2_nombre5">Logo Empresa B</span><small
-                            data-i18n="s2_sub6">Identidad</small></div>
+                    <div class="cap"><span data-i18n="s2_pieza_logo_b_nombre">Logo Empresa B</span><small
+                            data-i18n="s2_pieza_logo_b_sub">Identidad</small></div>
                 </div>
                 <div class="card rv" style="--i:4">
                     <div class="ph">logo_03.jpg</div>
-                    <div class="cap"><span data-i18n="s2_nombre7">Poster</span><small data-i18n="s2_sub8">Print</small>
+                    <div class="cap"><span data-i18n="s2_pieza_poster_nombre">Poster</span><small data-i18n="s2_pieza_poster_sub">Print</small>
                     </div>
                 </div>
                 <div class="card rv" style="--i:5">
                     <div class="ph">logo_04.jpg</div>
-                    <div class="cap"><span data-i18n="s2_nombre9">Packaging</span><small
-                            data-i18n="s2_sub10">Producto</small></div>
+                    <div class="cap"><span data-i18n="s2_pieza_packaging_nombre">Packaging</span><small
+                            data-i18n="s2_pieza_packaging_sub">Producto</small></div>
                 </div>
             </div>
         </section>
         <section>
-            <p class="tag rv" data-i18n="s3_tag1" style="--i:0"><b>fetch</b>("/proyectos/web");</p>
-            <h2 class="rv" data-i18n="s3_titulo2" style="--i:1">DESARROLLO<span class="cur"></span></h2>
+            <p class="tag rv" data-i18n="s3_tag" style="--i:0"><b>fetch</b>("/proyectos/web");</p>
+            <h2 class="rv" data-i18n="s3_titulo" style="--i:1">DESARROLLO<span class="cur"></span></h2>
             <div class="grid">
                 <a class="card rv" href="https://bioeconomia.bits.bo" target="_blank" rel="noopener noreferrer" style="--i:2">
-                    <img src="img/bioeconomia.jpg" alt="Atlas de Bioeconomía Bolivia">
-                    <div class="cap"><span data-i18n="s3_nombre3">Atlas de Bioeconomía Bolivia</span><small
-                            data-i18n="s3_sub4">Geoportal GIS · Mapas reales y geolocalización · BITS / Gobierno</small></div>
+                    <img src="img/bioeconomia.jpg" alt="Atlas de Bioeconomía Bolivia" loading="lazy" decoding="async" width="1920" height="1059">
+                    <div class="cap"><span data-i18n="s3_proyecto_atlas_nombre">Atlas de Bioeconomía Bolivia</span><small
+                            data-i18n="s3_proyecto_atlas_sub">Geoportal GIS · Mapas reales y geolocalización · BITS / Gobierno</small></div>
                 </a>
                 <a class="card rv" href="https://dangonz2277-glitch.github.io/digital_book/" target="_blank" rel="noopener noreferrer" style="--i:3">
-                    <img src="img/digital_book.jpg" alt="Danney's Digital Book">
-                    <div class="cap"><span data-i18n="s3_nombre5">Danney's Digital Book</span><small data-i18n="s3_sub6">Portfolio de modelaje · Comp Card digital · React</small></div>
+                    <img src="img/digital_book.jpg" alt="Danney's Digital Book" loading="lazy" decoding="async" width="3024" height="1714">
+                    <div class="cap"><span data-i18n="s3_proyecto_book_nombre">Danney's Digital Book</span><small data-i18n="s3_proyecto_book_sub">Portfolio de modelaje · Comp Card digital · React</small></div>
                 </a>
                 <a class="card rv" href="https://walkingweb.vercel.app" target="_blank" rel="noopener noreferrer" style="--i:4">
-                    <img src="img/walkingweb.jpg" alt="WalkingPad Web">
-                    <div class="cap"><span data-i18n="s3_nombre7">WalkingPad Web</span><small
-                            data-i18n="s3_sub8">Catálogo técnico y métricas de caminadoras · Next.js</small></div>
+                    <img src="img/walkingweb.jpg" alt="WalkingPad Web" loading="lazy" decoding="async" width="3024" height="1712">
+                    <div class="cap"><span data-i18n="s3_proyecto_walking_nombre">WalkingPad Web</span><small
+                            data-i18n="s3_proyecto_walking_sub">Catálogo técnico y métricas de caminadoras · Next.js</small></div>
                 </a>
             </div>
-            <h3 class="sub rv" data-i18n="s3_sub9" style="--i:5">proyectos anteriores y otros desarrollos</h3>
+            <h3 class="sub rv" data-i18n="s3_sub_otros" style="--i:5">proyectos anteriores y otros desarrollos</h3>
             <div class="list rv" style="--i:6">
-                <div class="row"><span class="d" data-i18n="s3_fecha_prev1">Web</span>
-                    <div><b data-i18n="s3_titulo_prev1">Cervecería Artesanal</b><small data-i18n="s3_tech_prev1">HTML · CSS · JavaScript</small>
-                        <p data-i18n="s3_desc_prev1">Sitio web para marca cervecera con catálogo de productos, galería y reservas. (Proyecto de cuenta previa de GitHub).</p>
+                <div class="row"><span class="d" data-i18n="s3_prev_cerveceria_tipo">Web</span>
+                    <div><b data-i18n="s3_prev_cerveceria_nombre">Cervecería Artesanal</b><small data-i18n="s3_prev_cerveceria_tech">HTML · CSS · JavaScript</small>
+                        <p data-i18n="s3_prev_cerveceria_desc">Sitio web para marca cervecera con catálogo de productos, galería y reservas. (Proyecto de cuenta previa de GitHub).</p>
                     </div>
                 </div>
-                <div class="row"><span class="d" data-i18n="s3_fecha_prev2">Multimedia</span>
-                    <div><b data-i18n="s3_titulo_prev2">Estación de Radio</b><small data-i18n="s3_tech_prev2">Audio en vivo · Programación · Responsive</small>
-                        <p data-i18n="s3_desc_prev2">Plataforma web para emisión radial con reproductor en directo y grilla de programas. (Proyecto de cuenta previa de GitHub).</p>
+                <div class="row"><span class="d" data-i18n="s3_prev_radio_tipo">Multimedia</span>
+                    <div><b data-i18n="s3_prev_radio_nombre">Estación de Radio</b><small data-i18n="s3_prev_radio_tech">Audio en vivo · Programación · Responsive</small>
+                        <p data-i18n="s3_prev_radio_desc">Plataforma web para emisión radial con reproductor en directo y grilla de programas. (Proyecto de cuenta previa de GitHub).</p>
                     </div>
                 </div>
-                <div class="row"><span class="d" data-i18n="s3_fecha_prev3">Web App</span>
-                    <div><b data-i18n="s3_titulo_prev3">Clínica Veterinaria</b><small data-i18n="s3_tech_prev3">Gestión de citas · Fichas de pacientes</small>
-                        <p data-i18n="s3_desc_prev3">Sistema web de administración para veterinaria con control de turnos e historiales médicos. (Proyecto de cuenta previa de GitHub).</p>
+                <div class="row"><span class="d" data-i18n="s3_prev_veterinaria_tipo">Web App</span>
+                    <div><b data-i18n="s3_prev_veterinaria_nombre">Clínica Veterinaria</b><small data-i18n="s3_prev_veterinaria_tech">Gestión de citas · Fichas de pacientes</small>
+                        <p data-i18n="s3_prev_veterinaria_desc">Sistema web de administración para veterinaria con control de turnos e historiales médicos. (Proyecto de cuenta previa de GitHub).</p>
                     </div>
                 </div>
-                <div class="row"><span class="d" data-i18n="s3_fecha10">Base de datos</span>
-                    <div><b data-i18n="s3_cargo11">Elecciones Subnacionales</b><small data-i18n="s3_lugar12">SQL ·
+                <div class="row"><span class="d" data-i18n="s3_otro_elecciones_tipo">Base de datos</span>
+                    <div><b data-i18n="s3_otro_elecciones_nombre">Elecciones Subnacionales</b><small data-i18n="s3_otro_elecciones_tech">SQL ·
                             Modelado ER</small>
-                        <p data-i18n="s3_desc13">Normalización y consultas SQL complejas.</p>
+                        <p data-i18n="s3_otro_elecciones_desc">Normalización y consultas SQL complejas.</p>
                     </div>
                 </div>
-                <div class="row"><span class="d" data-i18n="s3_fecha14">Android nativo</span>
-                    <div><b data-i18n="s3_cargo15">App Parques Nacionales</b><small data-i18n="s3_lugar16">Java ·
+                <div class="row"><span class="d" data-i18n="s3_otro_parques_tipo">Android nativo</span>
+                    <div><b data-i18n="s3_otro_parques_nombre">App Parques Nacionales</b><small data-i18n="s3_otro_parques_tech">Java ·
                             JSON</small>
-                        <p data-i18n="s3_desc17">Mapas interactivos.</p>
+                        <p data-i18n="s3_otro_parques_desc">Mapas interactivos.</p>
                     </div>
                 </div>
-                <div class="row"><span class="d" data-i18n="s3_fecha18">Móvil</span>
-                    <div><b data-i18n="s3_cargo19">App Viajes Interdepartamentales</b><small
-                            data-i18n="s3_lugar20">Rutas · precios</small>
-                        <p data-i18n="s3_desc21">Buscador de origen y destino.</p>
+                <div class="row"><span class="d" data-i18n="s3_otro_viajes_tipo">Móvil</span>
+                    <div><b data-i18n="s3_otro_viajes_nombre">App Viajes Interdepartamentales</b><small
+                            data-i18n="s3_otro_viajes_tech">Rutas · precios</small>
+                        <p data-i18n="s3_otro_viajes_desc">Buscador de origen y destino.</p>
                     </div>
                 </div>
             </div>
         </section>
         <section>
-            <p class="tag rv" data-i18n="s4_tag1" style="--i:0"><b>export</b> default redes;</p>
-            <h2 class="rv" data-i18n="s4_titulo2" style="--i:1">REDES<span class="cur"></span></h2>
+            <p class="tag rv" data-i18n="s4_tag" style="--i:0"><b>export</b> default redes;</p>
+            <h2 class="rv" data-i18n="s4_titulo" style="--i:1">REDES<span class="cur"></span></h2>
             <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">
-                <a class="card rv" href="https://www.instagram.com/by.arandia/" style="--i:2" target="_blank">
+                <a class="card rv" href="https://www.instagram.com/by.arandia/" style="--i:2" target="_blank" rel="noopener noreferrer">
                     <div class="ph">retrato_01.jpg</div>
-                    <div class="cap">@by.arandia<small data-i18n="s4_sub3">Instagram profesional · retratos y
+                    <div class="cap">@by.arandia<small data-i18n="s4_red_arandia_sub">Instagram profesional · retratos y
                             modelaje</small></div>
                 </a>
-                <a class="card rv" href="https://www.instagram.com/perez_arandia/" style="--i:3" target="_blank">
+                <a class="card rv" href="https://www.instagram.com/perez_arandia/" style="--i:3" target="_blank" rel="noopener noreferrer">
                     <div class="ph">foto_01.jpg</div>
-                    <div class="cap">@perez_arandia<small data-i18n="s4_sub4">Instagram personal · fotografía</small>
+                    <div class="cap">@perez_arandia<small data-i18n="s4_red_personal_sub">Instagram personal · fotografía</small>
                     </div>
                 </a>
-                <a class="card rv" href="https://instagram.com/GANXZ1212" style="--i:4" target="_blank">
+                <a class="card rv" href="https://instagram.com/GANXZ1212" style="--i:4" target="_blank" rel="noopener noreferrer">
                     <div class="ph">ganxz.jpg</div>
-                    <div class="cap">@GANXZ1212<small data-i18n="s4_sub5">Instagram · GANXZ, empresa cofundada</small>
+                    <div class="cap">@GANXZ1212<small data-i18n="s4_red_ganxz_sub">Instagram · GANXZ, empresa cofundada</small>
                     </div>
                 </a>
                 <a class="card rv" href="https://www.linkedin.com/in/daniel-perez-50bb01171" style="--i:5"
-                    target="_blank">
+                    target="_blank" rel="noopener noreferrer">
                     <div class="ph">linkedin.jpg</div>
-                    <div class="cap">LinkedIn<small data-i18n="s4_sub6">Daniel Pérez</small></div>
+                    <div class="cap">LinkedIn<small data-i18n="s4_red_linkedin_sub">Daniel Pérez</small></div>
                 </a>
                 <a class="card rv" href="mailto:by.arandia27@gmail.com" style="--i:6">
                     <div class="ph">mail.jpg</div>
-                    <div class="cap">by.arandia27@gmail.com<small data-i18n="s4_sub7">Correo</small></div>
+                    <div class="cap">by.arandia27@gmail.com<small data-i18n="s4_red_correo_sub">Correo</small></div>
                 </a>
-                <a class="card rv" href="https://wa.me/59175847572" style="--i:7" target="_blank">
+                <a class="card rv" href="https://wa.me/59175847572" style="--i:7" target="_blank" rel="noopener noreferrer">
                     <div class="ph">whatsapp.jpg</div>
-                    <div class="cap">+591 75847572<small data-i18n="s4_sub8">WhatsApp · La Paz, Bolivia</small></div>
+                    <div class="cap">+591 75847572<small data-i18n="s4_red_whatsapp_sub">WhatsApp · La Paz, Bolivia</small></div>
                 </a>
             </div>
         </section>
     </main>
-    <footer data-i18n="footer">© 2026 Daniel Pérez Arandia · La Paz, Bolivia</footer>
+    <footer class="status">
+        <span class="s-l"><span data-i18n="footer">© 2026 Daniel Pérez Arandia · La Paz, Bolivia</span></span>
+        <span class="s-r">
+            <span class="s-t">La Paz <time id="clock">--:--</time></span>
+            <span class="s-t" id="secno">1/4</span>
+            <button id="palbtn" type="button" aria-haspopup="dialog">Ctrl K</button>
+        </span>
+    </footer>
+    <div id="prog" aria-hidden="true"></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="bg.js"></script>
     <script src="script.js"></script>
 </body>
 
