@@ -1,0 +1,29 @@
+# Sistema operativo
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Dependencias y logs
+node_modules/
+*.log
+npm-debug.log*
+
+# Secretos y configuración local
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets.*
+
+# Editores y respaldos locales
+.vscode/
+.idea/
+*.bak
+*.tmp
+*.swp
+back/
+/es.js
